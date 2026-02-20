@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <title><%= project.name %> | Waitlist</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1><%= project.name %></h1>
+      <p><%= project.description %></p>
+      <% if (message) { %><p><strong><%= message %></strong></p><% } %>
+
+      <div class="progress-wrap">
+        <div class="progress" style="width:<%= percent %>%"></div>
+      </div>
+      <p><strong><%= totalVerified %></strong> verified / <%= project.target_signup_count %> target (<%= percent.toFixed(1) %>%)</p>
+      <small>Milestones: 25% · 50% · 75% · 100%</small>
+
+      <h3>Join waitlist</h3>
+      <form method="post" action="/project/<%= project.slug %>/signup">
+        <label>Email</label>
+        <input type="email" name="email" required />
+        <label>Referral code (optional)</label>
+        <input name="referral_code" value="<%= ref %>" placeholder="ABC123" />
+        <button type="submit">Join</button>
+      </form>
+
+      <h3>Magic link login</h3>
+      <form method="post" action="/project/<%= project.slug %>/login">
+        <label>Verified email</label>
+        <input type="email" name="email" required />
+        <button type="submit">Send magic link (logs)</button>
+      </form>
+    </div>
+  </body>
+</html>

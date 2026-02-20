@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Wait Game</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Wait Game MVP</h1>
+      <p>Create a gamified waitlist in under 2 minutes.</p>
+      <p><a href="/project/create">Create project</a></p>
+      <h3>Recent projects</h3>
+      <ul>
+      <% projects.forEach(p => { %>
+        <li><a href="/project/<%= p.slug %>"><%= p.name %></a></li>
+      <% }) %>
+      </ul>
+    </div>
+  </body>
+</html>
