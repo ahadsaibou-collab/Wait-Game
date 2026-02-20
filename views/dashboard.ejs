@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Dashboard | <%= project.name %></title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1><%= project.name %> Dashboard</h1>
+      <div class="row">
+        <div><strong>Rank</strong><br/>#<%= rank || '-' %></div>
+        <div><strong>Referrals</strong><br/><%= user.referral_count %></div>
+        <div><strong>Verified Signups</strong><br/><%= totalVerified %></div>
+      </div>
+
+      <h3>Your referral link</h3>
+      <p><a href="<%= referralLink %>"><%= referralLink %></a></p>
+
+      <div class="progress-wrap">
+        <div class="progress" style="width:<%= percent %>%"></div>
+      </div>
+      <p><%= percent.toFixed(1) %>% toward launch goal</p>
+    </div>
+  </body>
+</html>

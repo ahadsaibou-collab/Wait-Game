@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+.container {
+  max-width: 760px;
+  margin: 32px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+input, button, textarea {
+  width: 100%;
+  margin-top: 8px;
+  margin-bottom: 14px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  box-sizing: border-box;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.progress-wrap {
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+  height: 18px;
+}
+.progress {
+  background: #2563eb;
+  height: 100%;
+}
+.row { display: flex; gap: 12px; }
+.row > div { flex: 1; background: #f8fafc; border-radius: 8px; padding: 12px; }
+small { color: #6b7280; }
+a { color: #2563eb; }
